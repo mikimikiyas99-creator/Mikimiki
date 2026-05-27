@@ -1,0 +1,6 @@
+{
+  "name": "Miki Market",
+  "description": "Telegram Mini App marketplace with seller verification, passive leads analytics, and admin oversight panels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
